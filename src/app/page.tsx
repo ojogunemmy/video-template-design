@@ -1,11 +1,19 @@
-import Image from "next/image";
+import VideoPost  from "../../components/videopost";
 
 export default function Home() {
   return (
-    <div className="flex justify-center h-dvh items-center">
-        <div className="bg-red-200 h-96 w-96 rounded-sm">
-          
-        </div>
-    </div>
+    <main className="flex items-center justify-center min-h-screen bg-gray-100 p-4">
+      <div className="w-full max-w-md">
+        <VideoPost
+          videoUrl="https://www.youtube.com/embed/4Eyc9vMuWJg"
+          username="devemco"
+          caption="High-octane thrills in Extraction! 🚁💥 Join the mission as bullets fly and heroes rise. #Extraction #ActionMovieVibes"
+          textColor="text-gray-800"
+          initialLikes={57}
+          initialComments={18}
+          initialShares={9}
+        />
+      </div>
+    </main>
   );
 }
